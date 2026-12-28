@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Prabhjot Chahal</h1>
 <h3 align="center">A passionate developer and innovator at Wilfrid Laurier University!</h3>
 
-- 🔭 I’m currently working on **a portfolio website**
+- 🔭 I’m currently working on **a portfolio website** and **home lab**
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently working with AI Implementation with enterprise systems and privately.
 
-- 📫 How to reach me **chah2570@mylaurier.ca**
+- 📫 How to reach me **prabhjot.c100@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
