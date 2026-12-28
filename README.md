@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prabhjot Chahal</h1>
-<h3 align="center">A passionate developer and innovator at Wilfrid Laurier University!</h3>
+<h3 align="center">A passionate developer, innovator and graduate from Wilfrid Laurier University!</h3>
 
 - 🔭 I’m currently working on **a portfolio website** and **home lab**
 
